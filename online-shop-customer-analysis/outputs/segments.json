@@ -1,0 +1,66 @@
+{
+  "scaler_mean": [
+    4.448612019512386,
+    1.5471489501235185,
+    6.808343577386507
+  ],
+  "scaler_scale": [
+    1.558016077452202,
+    0.8076827719164187,
+    1.380658588841221
+  ],
+  "clusters": [
+    {
+      "name": "Regular customers",
+      "customers": 1455,
+      "median_recency": 184,
+      "median_frequency": 4,
+      "median_monetary": 1455,
+      "revenue_share": 16.9,
+      "centroid": [
+        0.46303690920927826,
+        0.21838964252497656,
+        0.3795431975525443
+      ]
+    },
+    {
+      "name": "Top customers",
+      "customers": 1182,
+      "median_recency": 16,
+      "median_frequency": 13,
+      "median_monetary": 4905,
+      "revenue_share": 73.3,
+      "centroid": [
+        -1.083361946800531,
+        1.5009114920749242,
+        1.3331467920516848
+      ]
+    },
+    {
+      "name": "Lost customers",
+      "customers": 1969,
+      "median_recency": 401,
+      "median_frequency": 1,
+      "median_monetary": 276,
+      "revenue_share": 3.7,
+      "centroid": [
+        0.8702739423965682,
+        -0.8790299152515446,
+        -0.9391905238374033
+      ]
+    },
+    {
+      "name": "Occasional customers",
+      "customers": 1246,
+      "median_recency": 24,
+      "median_frequency": 3,
+      "median_monetary": 720,
+      "revenue_share": 6.1,
+      "centroid": [
+        -0.8884161842943806,
+        -0.29030353599229686,
+        -0.2239061303444668
+      ]
+    }
+  ]
+}

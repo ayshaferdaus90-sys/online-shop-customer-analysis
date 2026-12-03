@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Shop Customer Analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Online Shop Customer Analysis</h1>
+  <p>A small data project with Python (pandas, scikit-learn). It looks at the orders of a UK online shop (2009&ndash;2011), groups the customers and predicts who will buy again.</p>
+</header>
+
+<main>
+  <p id="message" class="message" hidden>
+    No data found. Run the Python steps 1 to 5 first (see README), then reload this page.
+  </p>
+
+  <section>
+    <h2>1. The data in numbers</h2>
+    <div id="cards" class="cards"></div>
+  </section>
+
+  <section>
+    <h2>2. Revenue per month</h2>
+    <div id="monthly" class="bars"></div>
+    <p class="note">The last month in the data is not complete.</p>
+  </section>
+
+  <section>
+    <h2>3. Top products and countries</h2>
+    <div class="two">
+      <div>
+        <h3>Top 10 products</h3>
+        <table id="products"></table>
+      </div>
+      <div>
+        <h3>Top 5 countries</h3>
+        <table id="countries"></table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. Customer groups (RFM + KMeans)</h2>
+    <p>Every customer is described by 3 numbers: days since the last order (R), number of orders (F) and money spent (M). KMeans puts similar customers into 4 groups.</p>
+    <table id="segments"></table>
+  </section>
+
+  <section>
+    <h2>5. Who buys again?</h2>
+    <p id="model-text"></p>
+    <table id="models"></table>
+  </section>
+
+  <section>
+    <h2>6. Try it yourself</h2>
+    <p>Enter a customer. The page finds the group and the chance of buying again. The calculation runs in your browser with the numbers from my Python model.</p>
+    <form id="tester">
+      <label>Days since last order
+        <input type="number" id="r" min="0" value="120">
+      </label>
+      <label>Number of orders
+        <input type="number" id="f" min="1" value="2">
+      </label>
+      <label>Total spent (&pound;)
+        <input type="number" id="m" min="1" value="400">
+      </label>
+      <button type="submit">Check customer</button>
+    </form>
+    <p>
+      Examples:
+      <button type="button" class="link" id="ex-new">new small customer</button> &middot;
+      <button type="button" class="link" id="ex-loyal">loyal big customer</button>
+    </p>
+    <div id="result" class="result" hidden></div>
+  </section>
+
+  <section>
+    <h2>What I learned and the limits</h2>
+    <ul>
+      <li>Cleaning took a big part of the work: cancelled orders and rows without a customer id had to go.</li>
+      <li>The model only uses 3 numbers (R, F, M). More information (products, country, month) could make it better.</li>
+      <li>I tested on one shop and one time period, so the result may not work for other shops.</li>
+      <li>This is a learning project, not a tool for real business decisions.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Data: UCI "Online Retail II" dataset. Made with Python, pandas, scikit-learn, HTML, CSS and a little JavaScript.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

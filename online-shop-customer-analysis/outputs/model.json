@@ -1,0 +1,57 @@
+{
+  "cutoff": "2011-06-30",
+  "days_ahead": 90,
+  "customers": 5013,
+  "buy_again_share": 33.9,
+  "models": [
+    {
+      "name": "Baseline (always the most common answer)",
+      "accuracy": 0.661,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 425,
+      "tn": 829
+    },
+    {
+      "name": "Logistic regression",
+      "accuracy": 0.77,
+      "precision": 0.704,
+      "recall": 0.553,
+      "f1": 0.619,
+      "tp": 235,
+      "fp": 99,
+      "fn": 190,
+      "tn": 730
+    },
+    {
+      "name": "Random forest",
+      "accuracy": 0.775,
+      "precision": 0.749,
+      "recall": 0.506,
+      "f1": 0.604,
+      "tp": 215,
+      "fp": 72,
+      "fn": 210,
+      "tn": 757
+    }
+  ],
+  "scaler_mean": [
+    4.638209380736876,
+    1.4638104343191711,
+    6.702584843203751
+  ],
+  "scaler_scale": [
+    1.2740973921026046,
+    0.7700362100894261,
+    1.3488089333271713
+  ],
+  "coef": [
+    -0.6877749589336025,
+    0.3186893761867495,
+    0.609620764590669
+  ],
+  "intercept": -0.84719919238623
+}
